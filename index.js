@@ -8,7 +8,7 @@ const token = "ODk3NzAzNTMyNjUwNzAwODAy.YWZhkA.8n-NkDQfBDxPECCOgz-dHvOLRio";
 const prefix = "!";
 
 client.on('ready', () => {
-    client.user.setActivity("Made by August#6458 || displayminjadine on yt");
+    client.user.setActivity("!help");
     console.log("Bot is ready!")
     });
 
