@@ -4,7 +4,7 @@ const client = new Discord.Client();
 const { readdirSync } = require('fs');
 const { join } = require('path')
 
-const token = "ODk3NzAzNTMyNjUwNzAwODAy.YWZhkA.wuwh3JE9pViEcnYt2LrSK_ZTmBc";
+const token = "ODk3NzAzNTMyNjUwNzAwODAy.YWZhkA.8n-NkDQfBDxPECCOgz-dHvOLRio";
 const prefix = "!";
 
 client.on('ready', () => {
